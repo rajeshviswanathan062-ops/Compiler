@@ -1,0 +1,17 @@
+Initially when computers came they did a specific task. After some time they made general. They were by operating  mechanically then electrical switches and bulbs.
+
+After some time batch processing and time sharing were introduced. Unix is a popular operating system which used these. It introduced concepts like file directory networking.
+
+Initially coding was done in low level languages. Two numbers were subtracted and checked whether thet were zero positive negative caused a overflow and goto was used to write conditions and loops. There was no concept of functions. It took a very long time to write small programs and find bugs and correct them.
+
+Assembly language solved them partially.
+
+High level languages made them still simpler so even a person with less knowledge in programming could write programs. But high level languages were not as fast as assembly. The language which achiieved them was Fortran. It is still used in coding many software. Cuda supports fortran.
+
+High level languages achieve this by 2 pass compilation.
+
+Several improvements were made to a high level language C. There are multiple levels of optimisation done to achieve this. Initially Unix was written in low level, then assembly and then C.
+Initially Unix ran in only one type of hardware. After this change it runs on most computers and embedded systems.
+It is the Os which runs all supercomputers.
+But a small part of the Os is still written in low level language.
+Parts of Windows are written in High level languages depending on performance requirement.
